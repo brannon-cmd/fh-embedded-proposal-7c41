@@ -1,0 +1,573 @@
+<!doctype html><html><head><meta charset=utf8>
+<meta name="robots" content="noindex,nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FareHarbor Protection Proposal</title>
+<meta name="claude:search" content="A partner proposal page for embedded protection at a booking platform's checkout. It explains a pay-per-qualified-render placement fee, a trip cancellation program run by the insurer partner, and new operator value, with scenario tables and sliders that model seven-year earnings. Dark teal hero band with key figures, then light sections with tables, cards and bar charts.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F7F8;--surface:#FFFFFF;--ink:#172D32;--body:#31484D;--muted:#516266;--line:#D6E3E8;--soft:#EDF3F5;--accent:#00869B;--deep:#005367;--fh:#4FB3C2;--tc:#7FA8B0;--band:#172D32;--band-ink:#EDF3F5;--band-sub:#8FC9D2;--warn:#9A6400;--f:'Public Sans',Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1C20;--surface:#152A2F;--ink:#EDF3F5;--body:#D6E3E8;--muted:#A9BEC4;--line:#2C454B;--soft:#1C363C;--accent:#5CC0CF;--deep:#8FC9D2;--fh:#2E8FA0;--tc:#5E8A92;--band:#0A1518;--warn:#F0B95A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1C20;--surface:#152A2F;--ink:#EDF3F5;--body:#D6E3E8;--muted:#A9BEC4;--line:#2C454B;--soft:#1C363C;--accent:#5CC0CF;--deep:#8FC9D2;--fh:#2E8FA0;--tc:#5E8A92;--band:#0A1518;--warn:#F0B95A;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font:15.5px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--f);color:var(--ink);margin:0;text-wrap:balance}h2{font-size:clamp(22px,2.6vw,30px);font-weight:800;line-height:1.15}h3{font-size:16px;font-weight:700;line-height:1.3}p{margin:0}a{color:var(--accent)}
+.inner{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}.sub{color:var(--muted);font-size:14px;max-width:72ch}.hint{font-size:12.5px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:32px}
+.hero .inner{display:flex;flex-direction:column;gap:20px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+.brand{font:700 13px var(--f);letter-spacing:.06em;color:var(--band-ink)}.brand span{color:var(--band-sub);font-weight:500}
+.conf{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--band-sub);border:1px solid var(--band-sub);border-radius:99px;padding:3px 10px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid #2C454B}
+.tabs a{font:600 14px var(--f);color:var(--band-sub);text-decoration:none;padding:10px 14px;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a[aria-current="page"]{color:var(--band-ink);border-bottom-color:#5CC0CF}.tabs a:hover{color:var(--band-ink)}
+.hero-body{display:flex;flex-direction:column;gap:20px;padding-top:8px}
+.hero-h{color:#5CC0CF;font-size:clamp(28px,3.9vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.01em}
+.hero-sub{font-size:clamp(18px,2.1vw,22px);font-weight:600;line-height:1.4;color:var(--band-ink);max-width:56ch}
+.stats{display:grid;grid-template-columns:1.2fr repeat(4,1fr);gap:1px;background:#2C454B;border-radius:12px;overflow:hidden;margin-top:6px}
+.stat{background:#1B353B;padding:16px 18px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.stat b{font:800 30px/1.05 var(--f);color:var(--band-ink);font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--band-sub);line-height:1.45}.stat .k{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5CC0CF}
+.stat.hl{background:#00869B;justify-content:center}.stat.hl b{font-size:clamp(36px,4.4vw,46px);color:#fff}.stat.hl span{color:#E3F5F7;font-weight:600}
+.fn{font-size:12px;color:var(--band-sub);margin-top:-6px;max-width:110ch}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px}
+nav.toc a{font-size:13px;font-weight:600;color:var(--band-ink);text-decoration:none;border:1px solid #3A5A61;border-radius:99px;padding:5px 12px}
+nav.toc a:hover,nav.toc a:focus-visible{background:#24434A;outline:none}
+@media (max-width:900px){.stats{grid-template-columns:1fr 1fr}.stat.hl{grid-column:1/-1}}
+@media (max-width:520px){.stats{grid-template-columns:1fr}}
+</style>
+<header class="hero">
+  <div class="inner">
+    <div class="top"><span class="brand">vQuip <span>× FareHarbor</span></span><span class="conf">Updated proposal · Not final until ratified</span></div>
+    <nav class="tabs" aria-label="Views">
+      <a href="#overview" data-tab="overview" aria-current="page">Overview</a>
+      <a href="#walkthrough" data-tab="walkthrough">Checkout walkthrough</a>
+    </nav>
+    <div class="hero-body" id="heroBody">
+      <h1 class="hero-h">One checkout widget. Three ways for FareHarbor to earn.</h1>
+      <p class="hero-sub">Placement pay on every completed booking, a margin on trip cancellation, and a reason for operators to join and stay. vQuip runs everything insurance.</p>
+      <div class="stats">
+        <div class="stat hl"><b id="heroTot"></b><span>total seven-year impact to FareHarbor*</span></div>
+        <div class="stat"><span class="k">Placement + setup fees</span><b id="heroPlace"></b><span>$75 per 1,000 renders of vQuip’s liability and damage protection at checkout, plus a one-time $50 per operator. Paid whether or not the guest buys.</span></div>
+        <div class="stat"><span class="k">Trip cancellation</span><b id="heroTc"></b><span>A share of the margin on a trip cancellation program for FareHarbor’s network, run end to end by vQuip. Illustrative, at a placeholder 30% split.</span></div>
+        <div class="stat"><span class="k">Paid by vQuip</span><b id="heroVq"></b><span>Placement, setup and trip cancellation together, paid to FareHarbor directly.</span></div>
+        <div class="stat"><span class="k">Plus: new operators</span><b id="heroAcq"></b><span>Growth on top of what vQuip pays: FareHarbor’s own booking fees when protection, used as a sales tool, wins a modest 500 new operators, BRP Experiences’ 56 included.</span></div>
+      </div>
+      <p class="fn">*Moderate scenario over seven years: operators switched on growing from 20% (1,300) to 60% (3,901), 15% of guests adding trip cancellation (comparable programs report 15% to 25%), 500 new operators. Total impact is what vQuip pays (placement, setup and trip cancellation) plus FareHarbor’s own booking fees from new operators. Assumptions are at the bottom of the page.</p>
+      <nav class="toc" aria-label="Sections">
+        <a href="#changed">What changed</a><a href="#placement">How it works</a><a href="#menu">The full menu</a><a href="#earn">Three ways to earn</a><a href="#product">The product</a><a href="#operators">Operator benefits</a><a href="#refund">Trip cancellation</a><a href="#value">Impact to FareHarbor</a><a href="#scope">Technical scope</a><a href="#terms">Terms</a><a href="#next">Next steps</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<style>
+.wt{padding-block:24px 40px;display:flex;flex-direction:column;gap:14px}
+.wt-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:baseline}
+.wt-frame{width:100%;height:max(640px,calc(100vh - 220px));border:1px solid var(--line);border-radius:14px;background:#172D32;display:block}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 14px var(--f);color:var(--band-ink);background:var(--band);border-radius:10px;padding:10px 16px;text-decoration:none;align-self:flex-start}.btn:hover{filter:brightness(1.15)}
+</style>
+<div id="viewWalk" class="inner wt" hidden>
+  <div class="wt-bar">
+    <div class="head"><span class="eyebrow">Checkout walkthrough</span><h2>Operator setup and guest checkout, screen by screen</h2>
+      <p class="sub">A jet ski rental on FareHarbor: the operator switches vQuip on, then a guest books, adds protection and checks out. Liability, damage protection and trip cancellation appear in one vQuip widget, each as its own choice. Prices and limits shown are placeholders.</p></div>
+    <a class="btn" href="#overview" data-tab="overview">Back to the overview</a>
+  </div>
+  <iframe class="wt-frame" id="wtFrame" title="vQuip embedded checkout walkthrough"></iframe>
+</div>
+
+<style>
+main{display:flex;flex-direction:column;gap:56px;padding-block:44px 64px}
+section.blk{display:flex;flex-direction:column;gap:18px;scroll-margin-top:16px}
+.head{display:flex;flex-direction:column;gap:8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.callout{background:var(--band);color:var(--band-ink);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.callout p{color:var(--band-sub)}.callout strong{color:var(--band-ink)}.callout h3{color:var(--band-ink);font-size:20px}
+.draftnote{display:flex;flex-direction:column;gap:4px;border:1px solid var(--accent);background:var(--soft);border-radius:12px;padding:14px 18px}
+ul.ticks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+ul.ticks li{display:grid;grid-template-columns:18px 1fr;gap:8px;font-size:14.5px}
+ul.ticks li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--accent);margin-top:8px}ul.ticks strong{color:var(--ink)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:bottom}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--body)}td:first-child{font-weight:700;color:var(--ink)}
+.split{display:block;font-size:11.5px;color:var(--muted);font-weight:400}
+th.cmph{font-size:13px;font-weight:800;color:var(--ink)}.yes{color:var(--accent);font-weight:700}.no{color:var(--muted)}
+.note{font-size:13.5px;color:var(--body);border-left:3px solid var(--accent);padding:2px 0 2px 12px}
+.pill{display:inline-block;font:600 12px var(--f);color:var(--deep);background:var(--soft);border-radius:99px;padding:3px 10px}
+.progs{display:flex;flex-wrap:wrap;gap:8px}
+.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:10px;overflow:hidden}
+.mini div{background:var(--soft);padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:var(--muted)}.mini b{font:800 22px var(--f);color:var(--ink)}
+@media (max-width:900px){.g2,.g3{grid-template-columns:1fr}.mini{grid-template-columns:1fr 1fr}}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<main class="inner" id="viewOverview">
+
+  <div class="draftnote" role="note"><span class="eyebrow">Proposed terms</span><p><strong>Every rate, term and figure on this page is a working proposal.</strong> It is subject to legal review on both sides and is not final until ratified by vQuip and FareHarbor. Trip cancellation figures are illustrative until program terms are final with our carrier partners.</p></div>
+
+  <!-- WHAT CHANGED -->
+  <section class="blk" id="changed">
+    <div class="head"><span class="eyebrow">What changed and why</span><h2>A simpler, guaranteed way to pay FareHarbor, settled before launch</h2>
+      <p class="sub" style="max-width:80ch">Our insurance regulatory counsel reviewed the earlier model, a share of vQuip’s technology fee on each protected booking. Pay that rises and falls with insurance sales can make a partner look like it is selling insurance without a license. Rather than launch with that exposure for FareHarbor, its operators or vQuip, we changed the model now, before a single policy is written. FareHarbor is paid for placement, never for sales, under a definition counsel has approved.</p></div>
+    <div class="card">
+      <div class="tw">
+        <table aria-label="Earlier model compared with the updated model">
+          <thead><tr><th></th><th class="cmph">Earlier model</th><th class="cmph">Updated model</th></tr></thead>
+          <tbody>
+            <tr><td>When FareHarbor is paid</td><td>Only when a guest bought protection</td><td><strong>On every completed booking</strong> where vQuip’s widget renders, whether or not the guest buys</td></tr>
+            <tr><td>Who carries the risk if guests don’t buy</td><td>FareHarbor</td><td><strong>vQuip</strong></td></tr>
+            <tr><td>How pay is tracked</td><td>Against vQuip’s policy data</td><td><strong>Completed bookings, tracked automatically</strong> through the integration</td></tr>
+            <tr><td>FareHarbor’s role in the insurance sale</td><td>Pay tied to each sale</td><td><strong>None.</strong> Placement only, with no licensing, pricing or claims role</td></tr>
+            <tr><td>Trip cancellation</td><td>Not included</td><td><strong>Added</strong>, backed by carrier partners and run end to end by vQuip, with FareHarbor sharing the margin</td></tr>
+            <tr><td>How the rate moves</td><td>With guest purchases</td><td><strong>Reviewed every six months</strong> with real program data, by either side</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>What stays the same</h3>
+      <ul class="ticks">
+        <li><span><strong>One integration.</strong> FareHarbor drops vQuip’s widget in once; vQuip runs everything insurance.</span></li>
+        <li><span><strong>The operator value.</strong> Guests protected at checkout, claims kept off the operator’s policy, and a path to commercial insurance savings.</span></li>
+        <li><span><strong>The rollout.</strong> Motorized marine first, launching in May 2027 ahead of peak season.</span></li>
+        <li><span><strong>The growth story.</strong> Protection as a sales tool that wins and keeps operators.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PLACEMENT -->
+  <style>
+  .terms-list{display:grid;grid-template-columns:170px 1fr;gap:10px 16px;font-size:14.5px}.terms-list dt{font-weight:700;color:var(--ink)}.terms-list dd{margin:0}
+  .dyn{display:block;margin-top:8px;background:var(--soft);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:8px 12px;font-size:13.5px}.dyn b{color:var(--ink)}
+  @media (max-width:520px){.terms-list{grid-template-columns:1fr}.terms-list dd{margin-bottom:6px}}
+  </style>
+  <section class="blk" id="placement">
+    <div class="head"><span class="eyebrow">How it works · proposed</span><h2>Paid for placement, never for sales</h2>
+      <p class="sub">FareHarbor is paid when vQuip’s widget renders on a completed booking, whether or not the guest buys.</p></div>
+    <div class="card">
+      <h3>The placement fee</h3>
+      <dl class="terms-list">
+        <dt>Rate</dt><dd><b>$75 per 1,000 qualified renders.</b></dd>
+        <dt>What counts</dt><dd>A qualified render is a completed booking, from an operator that has switched protection on, for an approved activity, where vQuip’s widget renders a quote. One per completed booking. Trips outside vQuip’s programs never render the widget and don’t count.<span class="dyn"><b>Paid whether or not the guest buys.</b> FareHarbor earns the same if 10% or 40% of guests add protection.</span></dd>
+        <dt>Why this rate</dt><dd>A qualified render reaches a guest in the middle of booking a specific trip, which is worth more than a display ad view and stops short of a sale. FareHarbor’s rate reflects its scale, and either side can bring real program data to a review every six months. Premium and sales never set the rate.</dd>
+        <dt>Setup fee</dt><dd><b>$50 per operator</b>, once, for setup, mapping and testing, after the operator reaches 100 qualified renders and completes its first 90 days live. Paid as its own line on the quarterly statement.</dd>
+        <dt>Paid</dt><dd>Quarterly. Completed bookings are tracked automatically through the integration. Balances under $5,000 roll to the next quarter.</dd>
+        <dt>Never</dt><dd>Tied to purchases, a share of premium or a commission, and never taken from card processing costs, which vQuip carries.</dd>
+      </dl>
+    </div>
+  </section>
+
+
+
+  <!-- MENU -->
+  <section class="blk" id="menu">
+    <div class="head"><span class="eyebrow">The full menu</span><h2>One widget. The guest chooses.</h2>
+      <p class="sub">With trip cancellation added, vQuip becomes the one place for protection at FareHarbor checkout. Each product is its own unchecked choice, priced on its own, so guests pick exactly what they want and operators switch on what fits their activities.</p></div>
+    <div class="card">
+      <div class="combo">
+        <div><b>Liability</b><span>Protection during the trip if the guest injures someone or damages someone else’s property.</span></div>
+        <div><b>Damage protection</b><span>Protection for the rented equipment on motorized rentals, added on top of liability.</span></div>
+        <div><b>Trip cancellation</b><span>A refund of the non-refundable booking when a covered reason stops the trip.</span></div>
+        <div><b>Liability + damage + trip cancellation</b><span>The full set for motorized rentals: protected during the trip, refunded if it can’t happen.</span>
+        </div>
+      </div>
+      <p class="note">Liability and trip cancellation can each be bought on their own. Damage protection can’t be bought alone. It is only offered together with liability.</p>
+      <div class="tw">
+        <table aria-label="Products by activity group">
+          <thead><tr><th>Activity group</th><th>Eligible operators</th><th>Liability</th><th>Damage protection</th><th>Trip cancellation</th></tr></thead>
+          <tbody>
+            <tr><td>Motorized marine rentals<span class="split">Boats, jet skis, pontoons</span></td><td>1,255</td><td class="yes">Phase 1</td><td class="yes">Phase 1</td><td class="yes">From launch</td></tr>
+            <tr><td>Powersports rentals<span class="split">ATVs, UTVs, snowmobiles, scooters</span></td><td>612</td><td class="yes">Phase 2</td><td class="yes">Phase 2</td><td class="yes">From launch</td></tr>
+            <tr><td>Adventure<span class="split">Ziplines, rafting, climbing, horseback, scuba, axe throwing</span></td><td>1,603</td><td class="yes">Phase 2, with accident &amp; health</td><td class="no">n/a</td><td class="yes">From launch</td></tr>
+            <tr><td>Low-risk outdoor<span class="split">Kayak, canoe, bike, hiking, eco tours, fishing</span></td><td>2,979</td><td class="yes">Phase 2</td><td class="no">n/a</td><td class="yes">From launch</td></tr>
+            <tr><td>Venues, attractions and tours<span class="split">Museums, attractions, food and walking tours, boat and bus tours</span></td><td>~3,650</td><td class="no">Later</td><td class="no">n/a</td><td class="yes">From launch</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Trip cancellation works on every eligible booking, so FareHarbor’s whole network earns from the first launch, including the venues and tours that join liability later. Eligible operators by group come from FareHarbor’s activity crossover data: 6,502 operators in the launch groups for liability, about 10,150 for trip cancellation. An operator in more than one activity is counted once in each total.</p>
+    </div>
+  </section>
+
+  <!-- EARN -->
+  <section class="blk" id="earn">
+    <div class="head"><span class="eyebrow">The total picture</span><h2>Three ways FareHarbor earns</h2></div>
+    <div class="g3">
+      <div class="card"><h3>① Placement + setup fees</h3><p>$75 per 1,000 qualified renders, plus a one-time $50 setup fee per operator. Full terms are under How it works.</p></div>
+      <div class="card"><h3>② Trip cancellation margin</h3><p><b>30% of the program margin</b>, a current placeholder for the split, to be set together with FareHarbor. Earned on every guest who opts in, on every eligible booking, venues and tours included. Example at 30%: about <b id="tcFh2">$2.35</b> per opt-in on a $200 booking.</p></div>
+      <div class="card"><h3>③ New operators and retention</h3><p>Protection at checkout, plus a path to commercial insurance savings, gives operators a reason to choose FareHarbor and stay. Each new operator brings FareHarbor’s booking fee on every booking.</p></div>
+    </div>
+    <div class="card">
+      <h3>How each stream is calculated</h3>
+      <div class="tw">
+        <table aria-label="How each stream is calculated">
+          <thead><tr><th>Stream</th><th>Formula</th><th>Illustration</th></tr></thead>
+          <tbody>
+            <tr><td>① Placement fee</td><td>Completed bookings at switched-on operators × $75 per 1,000</td><td>1,000 completed bookings → $75</td></tr>
+            <tr><td>① Setup fee</td><td>Operators switched on × $50, paid once after 100 qualified renders and 90 days live</td><td>100 operators → $5,000</td></tr>
+            <tr><td>② Trip cancellation margin</td><td>Guests who opt in × FareHarbor’s share of (guest charge − program costs), 30% as a placeholder</td><td>$200 booking, 7% guest charge, 30% share → about $2.35 per opt-in</td></tr>
+            <tr><td>③ New operators</td><td>New operators × their bookings × FareHarbor’s booking fee</td><td>FareHarbor’s existing booking fee, unchanged</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+  <style>
+  .combo{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .combo div{background:var(--soft);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;border-top:3px solid var(--accent);min-width:0}
+  .combo b{color:var(--ink);font-size:15px}.combo span{font-size:13.5px}
+  .covg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .covg>div{background:var(--soft);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}.covg p{font-size:14px}
+  .svsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .svsteps div{display:flex;flex-direction:column;gap:4px;border-top:2px solid #5CC0CF;padding-top:10px;font-size:13.5px;min-width:0}.svsteps b{color:var(--band-ink)}.svsteps span{color:var(--band-sub)}
+  @media (max-width:900px){.combo,.covg{grid-template-columns:1fr 1fr}.svsteps{grid-template-columns:1fr}}
+  @media (max-width:520px){.combo,.covg{grid-template-columns:1fr}}
+  </style>
+  <section class="blk" id="product">
+    <div class="head"><span class="eyebrow">The product</span><h2>Protection built for the trip in the cart</h2>
+      <p class="sub">The same coverage FareHarbor has seen, now paired with the updated pay model. Liability is the core, damage protection is added for motorized rentals, and participant coverage fits non-motorized activities.</p></div>
+    <div class="card">
+      <h3>What guests can add for their trip</h3>
+      <div class="covg">
+        <div><span class="eyebrow">Marine and powersports</span><h3>Third-party liability</h3><p>Covers the guest if they injure someone else or damage someone else’s property: other riders, swimmers, people on other boats, docks and vehicles.</p></div>
+        <div><span class="eyebrow">Marine and powersports</span><h3>Damage protection</h3><p>Covers accidental damage to the rented equipment after a deductible, such as collision, grounding, submersion and docking damage.</p></div>
+        <div><span class="eyebrow">Non-motorized</span><h3>First-party liability + accident &amp; health</h3><p>Coverage for the participants themselves, including medical costs if they are injured during the activity.</p></div>
+      </div>
+      <h3 style="margin-top:8px">What the guest pays</h3>
+      <div class="tw">
+        <table aria-label="Guest price by product">
+          <thead><tr><th>Product</th><th>Guest price, all-in</th><th>Basis</th></tr></thead>
+          <tbody>
+            <tr><td>Marine liability only</td><td>~$20</td><td>Estimate from vQuip’s marine rater</td></tr>
+            <tr><td>Marine liability + damage</td><td>~$44</td><td>vQuip marine renter program history (138,000+ marine policies since 2018)</td></tr>
+            <tr><td>Powersports liability + damage<span class="split">provisional</span></td><td>~$39</td><td>Estimate until the embedded powersports rater is final</td></tr>
+            <tr><td>Non-motorized liability + accident &amp; health</td><td>~$17</td><td>Estimate</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">Estimated averages, not quotes. Prices that include damage protection are higher because they also cover the rented equipment; liability alone is the lower-priced choice.</p>
+    </div>
+  </section>
+
+  <!-- OPERATOR BENEFITS -->
+  <section class="blk" id="operators">
+    <div class="head"><span class="eyebrow">Benefits for operators</span><h2>Why operators switch it on, and why they stay</h2>
+      <p class="sub" style="max-width:80ch">Operators switch it on in FareHarbor at no cost. The guest buys the coverage; the operator gets a better-protected business, a path to lower insurance costs and no claims work.</p></div>
+    <div class="g3">
+      <div class="card"><span class="eyebrow">Protected CGL, separate liability</span><h3>Guest claims stay off the operator’s policy</h3><p>A guest claim goes to the guest’s coverage first, keeping the operator’s loss history clean. Proof point: after a serious powersports rental accident, a $1 million demand against the operator was resolved through the renter’s coverage. Nothing was paid under the operator’s policy.</p></div>
+      <div class="card"><span class="eyebrow">Commercial insurance savings</span><h3>A path to lower CGL costs</h3><p>That clean record earns better pricing on the operator’s own policy. Operators who move their CGL to vQuip can save up to 35%; savings vary by operator.</p></div>
+      <div class="card"><span class="eyebrow">All-in-one, through FareHarbor</span><h3>One access point for protection</h3><p>Liability, damage protection and trip cancellation in one widget, switched on from the FareHarbor dashboard, with a direct line to vQuip for commercial coverage.</p></div>
+      <div class="card"><span class="eyebrow">Claims off the front desk</span><h3>Fewer damage disputes, no claims work</h3><p>vQuip handles claims, refunds and guest emails. Damage is covered rather than argued over, and protection can replace damage deposits.</p></div>
+      <div class="card"><span class="eyebrow">More bookings, firmer policies</span><h3>Guests commit, and plans can change</h3><p>Modeled at about 4% more bookings from the same traffic. Trip cancellation lets operators hold a firmer cancellation policy without upsetting guests.</p></div>
+    </div>
+  </section>
+
+  <!-- TRIP CANCELLATION -->
+  <style>
+  .flow5{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:f}
+  .flow5 li{background:var(--soft);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;min-width:0}
+  .flow5 li::before{counter-increment:f;content:counter(f);font:600 12px var(--mono);color:var(--accent)}.flow5 b{color:var(--ink);font-size:14.5px}
+  .formula{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}.formula>div{flex:1 1 120px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);min-width:0}.formula b{font:800 26px var(--f);color:var(--ink);font-variant-numeric:tabular-nums}.formula .fhc{background:var(--soft);border-color:var(--accent)}.formula .fhc b{color:var(--accent)}.formula .op{align-self:center;font:800 22px var(--f);color:var(--muted)}
+  .perop div{background:var(--surface);padding:14px;display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--muted);min-width:0}
+  .perop b{font:800 26px var(--f);color:var(--ink);font-variant-numeric:tabular-nums}.perop .fhc{background:var(--soft)}.perop .fhc b{color:var(--accent)}
+  @media (max-width:900px){.flow5{grid-template-columns:1fr 1fr}.perop{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.flow5,.perop{grid-template-columns:1fr}}
+  </style>
+  <section class="blk" id="refund">
+    <div class="head"><span class="eyebrow">Sweetening the partnership · Trip cancellation</span><h2>A trip cancellation program for FareHarbor, run by vQuip</h2>
+      <p class="sub" style="max-width:80ch">FareHarbor operators have already shown that guests pay for flexibility: Trip Protection brought in $10.1 million for FareHarbor operators in 2025. FareHarbor’s team has shown interest in trip cancellation. Our proposal: a program built for FareHarbor’s network, backed by carrier partners, run end to end by vQuip and shown under vQuip’s brand at checkout, so neither FareHarbor nor its operators handle refunds. How it should sit alongside FareHarbor’s Trip Protection is a question we want to work through with FareHarbor; our recommendation is one cancellation option per checkout.</p></div>
+    <div class="card">
+      <h3>The idea in three steps</h3>
+      <ol class="flow5">
+        <li><b>The guest opts in</b><span>Trip cancellation is its own unchecked box in vQuip’s widget, priced at about 6% to 8% of the booking.</span></li>
+        <li><b>A covered reason stops the trip</b><span>Illness, injury or travel delay. The program refunds the guest 100% of the covered, non-refundable booking value.</span></li>
+        <li><b>Refunds come from the program</b><span>The operator’s cancellation policy stays as it is. Covered refunds are paid by the program, not by the operator.</span></li>
+      </ol>
+      <p class="hint">Operating details are being finalized with our carrier partners and will be shaped with FareHarbor’s team.</p>
+    </div>
+    <div class="g3">
+      <div class="card"><span class="eyebrow">For guests</span><h3>Their money back when life gets in the way</h3><ul class="ticks"><li><span><strong>100% of the non-refundable booking</strong> for covered reasons such as illness, injury or travel delay.</span></li><li><span><strong>Opt-in, clearly priced</strong> and shown on its own line.</span></li></ul></div>
+      <div class="card"><span class="eyebrow">For operators</span><h3>No refund work, no refunds out of pocket</h3><ul class="ticks"><li><span><strong>Covered refunds are paid by the program</strong>, not the operator, and the operator’s cancellation policy stays as it is.</span></li><li><span><strong>Room for a firmer cancellation policy</strong> without upsetting guests.</span></li></ul></div>
+      <div class="card"><span class="eyebrow">For FareHarbor</span><h3>A margin on every opt-in, no refund work</h3><ul class="ticks"><li><span><strong>A share of the program margin</strong> on every guest who opts in, with 30% as a current placeholder.</span></li><li><span><strong>One integration</strong>: the same widget as liability.</span></li></ul></div>
+    </div>
+    <div class="card">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><h3>How the program’s money flows</h3><span class="pill">Proposed</span></div>
+      <p>The guest pays about 6% to 8% of the booking; the figures on this page use 7%. Program costs come off the top: carrier partners, claims administration, state taxes and card processing. The margin that remains is shared by FareHarbor and vQuip. FareHarbor’s share is to be set together, with 30% as a current placeholder.</p>
+      <div class="tw">
+        <table aria-label="Trip cancellation program terms" hidden>
+          
+          <tbody>
+            
+          </tbody>
+        </table>
+      </div>
+      <p class="note">FareHarbor can choose to share part of its margin with operators without changing the guest price. Final covered reasons, pricing and costs are set with our carrier partners before launch.</p>
+    </div>
+  </section>
+
+  <!-- VALUE -->
+  <style>
+  .ctrls{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:18px;align-items:start}
+  .ctl{display:flex;flex-direction:column;gap:6px;min-width:0}.ctl label,.ctl .lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .rr{display:flex;align-items:center;gap:12px}.rr input{flex:1;min-width:0;accent-color:var(--accent);height:44px}.rr output{font:600 15px var(--mono);color:var(--ink);min-width:64px;text-align:right;white-space:nowrap}
+  .seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+  .seg button{flex:1;font:600 13px var(--f);color:var(--muted);background:var(--surface);border:0;padding:12px 6px;cursor:pointer;min-height:44px}.seg button+button{border-left:1px solid var(--line)}.seg button[aria-pressed="true"]{background:var(--band);color:var(--band-ink)}
+  .vtag{display:flex;align-items:center;gap:8px}.num{font:600 12px var(--mono);width:24px;height:24px;border-radius:99px;display:inline-grid;place-items:center;color:var(--band-ink);background:var(--band);flex:none}
+  .vbig{font:800 clamp(30px,3.6vw,40px)/1 var(--f);color:var(--ink);font-variant-numeric:tabular-nums}.vbig small{font:600 13px var(--f);color:var(--muted);margin-left:6px}
+  .bars{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;align-items:end;height:130px;padding-top:20px;border-bottom:1px solid var(--line)}
+  .bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px;min-width:0}.bar .v{font:600 10px var(--mono);color:var(--ink);white-space:nowrap}
+  .bar .col{width:100%;max-width:40px;border-radius:5px 5px 0 0;min-height:2px;transition:height .25s}
+  .xl{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;font:500 11px var(--mono);color:var(--muted);text-align:center}
+  table.scen{min-width:720px;font-variant-numeric:tabular-nums}table.scen th,table.scen td{text-align:right;white-space:nowrap}table.scen th:first-child,table.scen td:first-child{text-align:left}table.scen th{white-space:normal}
+  table.scen tr.sel td{background:var(--soft)}table.scen td.tot{font-weight:800;color:var(--ink)}
+  .total{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
+  .big{font:800 clamp(44px,6.5vw,72px)/1 var(--f);color:var(--ink);font-variant-numeric:tabular-nums}
+  .brp .kick{margin:0;color:var(--band-sub)}.brp .kick b{font:800 22px var(--f);color:var(--band-ink)}.brp{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:center}.brp .vbig{color:var(--band-ink)}
+  .facts{display:flex;flex-wrap:wrap;gap:8px}.facts span{font-size:13px;color:var(--band-ink);border:1px solid #3A5A61;border-radius:99px;padding:4px 11px}
+  @media (max-width:900px){.ctrls,.brp{grid-template-columns:1fr}}
+  @media (max-width:520px){.bar .v{font-size:9px}.bars,.xl{gap:3px}}
+  </style>
+  <section class="blk" id="value">
+    <div class="head"><span class="eyebrow">Impact to FareHarbor · seven years</span><h2>What vQuip pays, and what it grows</h2>
+      <p class="sub">Start from the fixed scenarios, then test the assumptions with the sliders. Placement fees don’t depend on whether guests buy. Trip cancellation depends on how many guests opt in.</p></div>
+    <div class="card">
+      <h3>The three scenarios at a glance</h3>
+      <div class="tw">
+        <table class="scen" aria-label="Scenario summary">
+          <thead><tr><th>Scenario</th><th>Operators switched on, year 1 → 5, then held</th><th>Guests opting in to trip cancellation, year 5</th><th>New operators</th><th>① Placement + setup fees</th><th>② Trip cancellation</th><th>Paid by vQuip ① + ②</th><th>③ New-operator booking fees</th><th>Total impact</th></tr></thead>
+          <tbody id="scenRows"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ctrls">
+        <div class="ctl"><span class="lbl" id="scLbl">Scenario</span>
+          <div class="seg" role="group" aria-labelledby="scLbl">
+            <button type="button" data-sc="cons" aria-pressed="false">Conservative</button>
+            <button type="button" data-sc="real" aria-pressed="true">Moderate</button>
+            <button type="button" data-sc="aggr" aria-pressed="false">Aggressive</button>
+          </div><span class="hint" id="scHint"></span></div>
+        <div class="ctl"><label for="adopt">Operators switched on by year 5 (of 6,502)</label><div class="rr"><input id="adopt" type="range" min="10" max="100" step="1" value="60"><output id="adoptOut" for="adopt">60%</output></div><span class="hint">Ramps up over five years, then holds at this level through year 7.</span></div>
+        <div class="ctl"><label for="att">Guests adding trip cancellation by year 5</label><div class="rr"><input id="att" type="range" min="5" max="30" step="1" value="15"><output id="attOut" for="att">15%</output></div><span class="hint">Comparable programs report 15% to 25%; 10% is our conservative case.</span></div>
+        <div class="ctl"><label for="nw">New operators won</label><div class="rr"><input id="nw" type="range" min="56" max="2500" step="1" value="500"><output id="nwOut" for="nw">500</output></div><span class="hint">Joining over the first three years, then booking through year 7. BRP’s 56 included.</span></div>
+      </div>
+    </div>
+    <div class="g3">
+      <div class="card"><span class="vtag"><span class="num">1</span><span class="eyebrow">Placement + setup fees</span></span><div class="vbig" id="v1"></div><div class="bars" id="b1"></div><div class="xl" id="x1"></div><p class="note" id="n1"></p></div>
+      <div class="card"><span class="vtag"><span class="num">2</span><span class="eyebrow">Trip cancellation</span></span><div class="vbig" id="v2"></div><div class="bars" id="b2"></div><div class="xl" id="x2"></div><p class="note" id="n2"></p></div>
+      <div class="card"><span class="vtag"><span class="num">3</span><span class="eyebrow">New operators</span></span><div class="vbig" id="v3"></div><div class="bars" id="b3"></div><div class="xl" id="x3"></div><p class="note" id="n3"></p></div>
+    </div>
+    <div class="card total"><div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span class="eyebrow">Paid to FareHarbor by vQuip at these settings · ① + ②</span><p class="sub" id="ltSub"></p></div><div class="big" id="ltTot"></div></div>
+    <p class="note">Not counted above: Cover Genius, a protection provider, reports that protection at checkout lifts conversion about 8%. Taking half that, about 4% more bookings on the same traffic would add to FareHarbor’s booking fees.</p>
+    <p class="note"><strong>Launching everything at once.</strong> The figures above assume motorized marine launches in May 2027 and powersports, adventure and low-risk outdoor follow in October 2027. If all activity groups launch together in May, FareHarbor would earn placement fees on those bookings about five months sooner, which could add to every scenario. All figures on this page are illustrative planning estimates. They are not a guarantee of results, adoption or payment.</p>
+    <div class="callout brp">
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <span class="eyebrow" style="color:var(--band-sub)">BRP Experiences · a strategically aligned network</span>
+        <div class="vbig" id="vBrp"></div>
+        <p class="kick"><b id="vBrpTc"></b> <span id="brpTcNote"></span></p>
+        <p>Seven-year booking and placement fees once the 56 BRP Experiences operators insured by vQuip, and not yet on FareHarbor, join. As BRP Experiences’ premier insurance partner, vQuip gives BRP another reason to bring them over.</p>
+        <p><strong>A benefit we bring to BRP together.</strong> FareHarbor and vQuip can bring embedded protection to BRP Experiences as a joint benefit that helps BRP grow its network and strengthens our alliance.</p>
+      </div>
+      <div class="facts"><span>92 BRP operators insured by vQuip</span><span>56 not on FareHarbor yet</span><span>$400 average booking, about 2× the network average</span><span>Included in the totals above</span></div>
+    </div>
+  </section>
+
+  <!-- LONG TAIL -->
+  <section class="blk" id="longtail">
+    <div class="head"><span class="eyebrow">The long tail</span><h2>Built once, worth more every year</h2>
+      <p class="sub">Every new product and market runs through the same widget and integration, with minimal new engineering. None of this is in the figures above.</p></div>
+    <div class="g3">
+      <div class="card"><h3>Canada (planned)</h3><p>Trip cancellation for Canadian bookings is our planned first expansion, followed by liability in Canada. Timing is not yet set.</p></div>
+      <div class="card"><h3>Venues and tours</h3><p>Already earning through trip cancellation from launch, and joining liability in a later phase.</p></div>
+      <div class="card"><h3>New products</h3><p>Accident &amp; health and further programs plug into the same widget as they launch.</p></div>
+    </div>
+  </section>
+
+  <!-- SCOPE -->
+  <style>
+  table.lanes{min-width:560px}table.lanes td{font-weight:400;color:var(--body);width:50%}
+  .paysteps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:p}
+  .paysteps div{background:var(--soft);border-radius:10px;padding:12px;font-size:14px;display:flex;flex-direction:column;gap:4px}.paysteps div::before{counter-increment:p;content:counter(p);font:600 12px var(--mono);color:var(--accent)}
+  .phases{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .phase{border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line)}
+  .phase .ops{font:800 22px var(--f);color:var(--ink)}.phase.tcbar{grid-column:1/-1;border-top:4px solid var(--tc);background:var(--soft)}.phase.p1{border-top:4px solid var(--deep)}.phase.p2{border-top:4px solid var(--accent)}.phase.p3{border-top:4px solid var(--fh)}
+  @media (max-width:900px){.paysteps{grid-template-columns:1fr 1fr}.phases{grid-template-columns:1fr}}
+  </style>
+  <section class="blk" id="scope">
+    <div class="head"><span class="eyebrow">Technical scope</span><h2>vQuip builds it. FareHarbor drops it in.</h2>
+      <p class="sub">vQuip builds the widget and runs everything behind it. Everything here is open for discussion with FareHarbor’s team. Building in April and launching in May also gives time to bring powersports and non-motorized activities live alongside marine.</p></div>
+    <div class="g2">
+      <div class="card"><h3>FareHarbor</h3>
+        <ul class="ticks">
+          <li><span><strong>Drops in vQuip’s widget</strong> at checkout.</span></li>
+          <li><span><strong>Adds an operator switch</strong> to turn protection on.</span></li>
+          <li><span><strong>Shares booking details</strong> through the integration, including completed and cancelled bookings.</span></li>
+        </ul></div>
+      <div class="card"><h3>vQuip</h3>
+        <ul class="ticks">
+          <li><span><strong>Builds and maintains the widget</strong>, clearly vQuip-branded, with no FareHarbor branding.</span></li>
+          <li><span><strong>Maps activities automatically</strong> from what operators have uploaded, for operators to confirm.</span></li>
+          <li><span><strong>Runs everything else:</strong> pricing, payments, policies, refunds, claims, reporting and statements.</span></li>
+        </ul></div>
+    </div>
+    <p class="note"><strong>Payments:</strong> vQuip joins FareHarbor’s Stripe platform account as a connected account, and each protection charge is split to vQuip through Stripe.</p>
+    <div class="phases">
+      <div class="phase p1"><span class="eyebrow">Phase 1 · build April, launch May 2027</span><h3>Motorized marine rentals</h3><span class="ops">~1,250 operators</span></div>
+      <div class="phase p2"><span class="eyebrow">Phase 2 · May 2027 if ready, otherwise Q4 2027</span><h3>Adventure, low-risk outdoor and powersports rentals</h3><span class="ops">~5,200 operators</span><span class="hint">Our figures assume Q4 2027. Launching with marine in May could add upside; see the note under Impact to FareHarbor.</span></div>
+      <div class="phase p3"><span class="eyebrow">Later</span><h3>Liability for venues, attractions and tours</h3><span class="ops">Timing to follow</span></div>
+      <div class="phase tcbar"><span class="eyebrow">From the first launch · every eligible booking</span><h3>Trip cancellation, across all three phases</h3><span class="ops">~10,150 operators</span></div>
+    </div>
+  </section>
+
+  <!-- TERMS -->
+  <section class="blk" id="terms">
+    <div class="head"><span class="eyebrow">Partnership terms · proposed</span><h2>Clear terms, built to grow</h2>
+      </div>
+    <div>
+      <div class="card">
+        <dl class="terms-list">
+          <dt>Placement fee</dt><dd>$75 per 1,000 qualified renders.</dd>
+          <dt>Setup fee</dt><dd>$50 per operator, once, after 100 qualified renders and its first 90 days live.</dd>
+          <dt>Trip cancellation</dt><dd>A program for FareHarbor’s network, administered by vQuip and backed by carrier partners through Bluefields, under a separate program agreement. Guests pay about 6% to 8% of the booking. FareHarbor’s share of the program margin is a current placeholder of 30%, to be set together.</dd>
+          <dt>Payments</dt><dd>Quarterly, with placement fees (liability and damage) and the trip cancellation margin as separate line items. Balances under $5,000 roll to the next quarter.</dd>
+          <dt>Rate review</dt><dd>Every six months, either side can reopen the rate with a justified case; the other side doesn’t have to accept.</dd>
+          <dt>Ending placement pay</dt><dd>Either side, with 90 days’ written notice, for a documented reason: no new rate agreed within 30 days of a review, sustained invalid traffic or placement issues not fixed after notice, or booking data not shared through the integration. A regulatory change converts placement pay to an agreed alternative rather than ending it.</dd>
+          <dt>Term</dt><dd>One year, renewing automatically.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT -->
+  <section class="blk" id="next">
+    <div class="head"><span class="eyebrow">Proposed next steps</span><h2>From proposal to roadmap</h2></div>
+    <div class="card">
+      <ul class="ticks">
+        <li><span><strong>A legal-to-legal call</strong> so FareHarbor’s counsel can review the updated model directly with ours.</span></li>
+        <li><span><strong>In person on Thursday, February 4</strong>, with location and agenda to follow from FareHarbor.</span></li>
+        <li><span><strong>Build in April 2027, launch in May 2027</strong> with FareHarbor’s integrations team: motorized marine first, with powersports and non-motorized activities joining in May if ready.</span></li>
+        <li><span><strong>Trip cancellation design</strong> with our carrier partners in Q1, for launch alongside phase 1, including how it should sit alongside FareHarbor’s Trip Protection.</span></li>
+        <li><span><strong>The Stripe workshop</strong> on the payment split, with FareHarbor’s payments team and vQuip.</span></li>
+        <li><span><strong>An executive sponsor</strong> and named owners for each swim lane.</span></li>
+        <li><span><strong>The SOW and the embedded software agreement.</strong></span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <style>.people{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.person{display:flex;flex-direction:column;gap:2px;font-size:14px}.person b{color:var(--ink)}.em{font:500 12.5px var(--mono);color:var(--muted);user-select:all;word-break:break-all}@media (max-width:900px){.people{grid-template-columns:1fr 1fr}}</style>
+      <div class="people">
+        <div class="person"><b>Brannon Barry</b><span>Commercial</span><span class="em">brannon@vquip.com</span></div>
+        <div class="person"><b>Jake Serigne</b><span>Product</span></div>
+        <div class="person"><b>Jeff White</b><span>Payments</span></div>
+        <div class="person"><b>Ed Case</b><span>Integration</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<style>footer{border-top:1px solid var(--line);padding-block:20px 40px;font-size:12.5px;color:var(--muted)}footer .inner{display:flex;flex-direction:column;gap:6px}</style>
+<footer id="foot">
+  <div class="inner">
+    <p>Confidential. Prepared for FareHarbor. Figures are estimates for planning, not guarantees.</p>
+    <p><strong>Placement:</strong> FareHarbor activity crossover data. Launch activities: motorized marine rentals (~406K bookings a year) from May 2027; adventure (~1.23M), low-risk outdoor (~2.09M) and powersports rentals (~219K) from October 2027, the later of the two possible dates; ~6,500 eligible operators. $75 per 1,000 qualified renders; one qualified render per completed booking at a switched-on operator; $50 setup fee per operator.</p>
+    <p><strong>Trip cancellation (illustrative):</strong> ~7.59M eligible bookings a year across ~10,150 operators, live from mid-2027 on the same operator ramp. $200 average booking and a 7% guest charge, the middle of the proposed 6% to 8% range; program costs come off the top and FareHarbor’s placeholder 30% share of the margin is about $2.35 per opt-in. Opt-in assumptions: 10% conservative, 15% moderate, 20% aggressive. Comparable full-refund programs report 15% to 25% opt-in with an unchecked box; 10% is a conservative assumption, not a calculated floor. Final terms are set with our carrier partners. Figures assume no change to FareHarbor’s Trip Protection; how the two programs fit together is open for discussion with FareHarbor. Trip Protection figure: FareHarbor blog, “Trip Protection” (fareharbor.com/blog/trip-protection).</p>
+    <p><strong>Scenarios:</strong> conservative 10% → 40% of operators switched on and 250 new operators; moderate 20% → 60% and 500; aggressive 35% → 85% and 1,000. Adoption holds at the year-5 level after that. New operators: $200 average booking ($400 for BRP Experiences operators), 750 bookings a year each and a 6% FareHarbor booking fee; they join evenly over the first three years, switch on protection when they join, and keep booking through year 7. Their placement fees and setup fees are counted in ①, their trip cancellation in ②, and their booking fees in ③.</p>
+    <p>Coverage is provided and serviced by vQuip, LLC, a Bluefields company. FareHarbor does not sell, recommend or advise on insurance.</p>
+  </div>
+</footer>
+
+<script>
+{
+  // Placement: launch activities [annual bookings, share of year 1 live]
+  const LIAB=[[406190,8/12],[219328,3/12],[1234936,3/12],[2086862,3/12]];
+  const LOPS=6502, SETUP=50;
+  // Trip cancellation: eligible bookings, booking value, guest charge, program cost per opt-in, FareHarbor share of margin
+  const TCB=7590022, BOOK=200, CHG=.07, COST=6.16, FHSHARE=.3, TCY1=.5;
+  const TCM=(BOOK*CHG-COST)*FHSHARE, VQM=(BOOK*CHG-COST)-TCM;
+  // Program cost at any booking value: carrier 2.5%, administration 5% of premium, surplus lines tax ~4% of premium, card 2.9% + 30c
+  const tcCost=v=>v*.025*1.09+v*CHG*.029+.3, tcFh=v=>(v*CHG-tcCost(v))*FHSHARE;
+  // New operators
+  const BRP_N=56, BRP_VAL=400, VAL=200, FEE=.06, BK_OP=750, YRS=7, JOIN=[1/3,2/3,1,1,1,1,1];
+  const SC={cons:{ad:[.1,.2,.3,.35,.4],nw:250,att:10,name:'Conservative',hint:'10% → 40% switched on, 10% opt-in, 250 new operators.'},
+            real:{ad:[.2,.35,.5,.55,.6],nw:500,att:15,name:'Moderate',hint:'20% → 60% switched on, 15% opt-in, 500 new operators.'},
+            aggr:{ad:[.35,.6,.8,.85,.85],nw:1000,att:20,name:'Aggressive',hint:'35% → 85% switched on, 20% opt-in, 1,000 new operators.'}};
+  const $=id=>document.getElementById(id);
+  const kn=v=>v>=1e6?(v/1e6).toFixed(2)+'M':Math.round(v/1e3).toLocaleString()+'K';
+  const m=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'M':v>=1e3?'$'+Math.round(v/1e3)+'K':'$'+Math.round(v);
+  let st={sc:'real',adopt:60,att:15,nw:500};
+
+  function model(s){
+    const c=SC[s.sc], k=s.adopt/100/c.ad[4], out=[]; let prev=0;
+    for(let y=0;y<YRS;y++){
+      const ad=Math.min(1,c.ad[Math.min(y,4)]*k), active=ad*LOPS, rate=75;
+      const bk=LIAB.reduce((a,[b,f])=>a+b*(y?1:f),0)*ad;
+      const fee=bk*rate/1000, setup=Math.max(0,active-prev)*SETUP; prev=Math.max(prev,active);
+      const tc=TCB*(y?1:TCY1)*ad*(s.att/100)*TCM;
+      const j=JOIN[y], brp=Math.min(BRP_N,s.nw)*j, rest=Math.max(0,s.nw-BRP_N)*j;
+      // new operators switch on protection: placement and setup in (1), trip cancellation in (2), booking fees in (3)
+      const nFee=(brp+rest)*BK_OP*rate/1000, nSetup=(y<3?s.nw/3*SETUP:0);
+      const nTc=(brp*tcFh(BRP_VAL)+rest*tcFh(VAL))*BK_OP*(s.att/100);
+      const acq=brp*BK_OP*BRP_VAL*FEE+rest*BK_OP*VAL*FEE;
+      out.push({fee:fee+nFee,setup:setup+nSetup,place:fee+nFee+setup+nSetup,tc:tc+nTc,acq,active:Math.round(active),rate});
+    }
+    return out;
+  }
+  const sum=(a,k)=>a.reduce((t,x)=>t+x[k],0);
+  function bars(id,xid,vals,color){
+    const max=Math.max(...vals,1);
+    $(id).innerHTML=vals.map(v=>`<div class="bar"><span class="v">${m(v)}</span><span class="col" style="height:${Math.max(1,v/max*80)}%;background:${color}"></span></div>`).join('');
+    $(xid).innerHTML=vals.map((_,i)=>`<span>Y${i+1}</span>`).join('');
+  }
+  function render(){
+    const c=SC[st.sc], r=model(st);
+    document.querySelectorAll('[data-sc]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sc===st.sc)));
+    $('scHint').textContent=c.hint;
+    $('adopt').value=st.adopt; $('adoptOut').textContent=`${st.adopt}% · ${Math.round(LOPS*st.adopt/100).toLocaleString()}`;
+    $('att').value=st.att; $('attOut').textContent=`${st.att}% · ${kn(TCB*st.adopt/100*st.att/100)}/yr`;
+    $('nw').value=st.nw; $('nwOut').textContent=st.nw.toLocaleString();
+    const p=sum(r,'place'), t=sum(r,'tc'), a=sum(r,'acq');
+    bars('b1','x1',r.map(x=>x.place),'var(--accent)'); $('v1').innerHTML=m(p)+'<small>7 years</small>';
+    bars('b2','x2',r.map(x=>x.tc),'var(--tc)'); $('v2').innerHTML=m(t)+'<small>7 years</small>';
+    bars('b3','x3',r.map(x=>x.acq),'var(--fh)'); $('v3').innerHTML=m(a)+'<small>7 years</small>';
+    $('n1').innerHTML=`<b>${m(sum(r,'fee'))}</b> placement fees ($75 per 1,000 renders of vQuip’s liability and damage protection) + <b>${m(sum(r,'setup'))}</b> setup fees ($50 once per operator). Paid whether or not guests buy. ${r[4].active.toLocaleString()} operators switched on by year 5, held after that.`;
+    $('n2').textContent=`${st.att}% of guests opting in, about $${TCM.toFixed(2)} to FareHarbor each (at the placeholder 30% of the program margin, $${BOOK} average booking), on every eligible booking including venues and tours. Illustrative.`;
+    $('n3').textContent=`${st.nw.toLocaleString()} new operators, BRP’s 56 included, paying FareHarbor’s booking fee on every booking. Each new operator adds about $${Math.round((VAL*FEE+.075+(st.att/100)*TCM)*BK_OP).toLocaleString()} a year to FareHarbor: booking fees here, plus placement, setup and trip cancellation in ① and ②.`;
+    $('ltTot').textContent=m(p+t);
+    $('ltSub').textContent=`${c.name} ramp to ${st.adopt}% of operators switched on by year 5 (${Math.round(LOPS*st.adopt/100).toLocaleString()}), ${st.att}% trip cancellation opt-in and ${st.nw.toLocaleString()} new operators. Plus ${m(a)} in FareHarbor booking fees from new operators: ${m(p+t+a)} total seven-year impact.`;
+    const brpYr=BK_OP*(BRP_VAL*FEE+.075); $('vBrp').textContent=m(BRP_N*(brpYr*YRS+SETUP));
+    const brpTc=BRP_N*BK_OP*(st.att/100)*tcFh(BRP_VAL)*YRS; $('vBrpTc').textContent='+ '+m(brpTc); $('brpTcNote').textContent=`trip cancellation kicker at ${st.att}% opt-in, about $${tcFh(BRP_VAL).toFixed(2)} to FareHarbor per opt-in on a $400 booking`;
+  }
+  function fixed(sc){const s={sc,adopt:Math.round(SC[sc].ad[4]*100),att:SC[sc].att,nw:SC[sc].nw},r=model(s);return{p:sum(r,'place'),t:sum(r,'tc'),a:sum(r,'acq')};}
+  $('scenRows').innerHTML=['cons','real','aggr'].map(k=>{const c=SC[k],f=fixed(k);return `<tr${k==='real'?' class="sel"':''}><td>${c.name}</td><td>${Math.round(c.ad[0]*LOPS).toLocaleString()} → ${Math.round(c.ad[4]*LOPS).toLocaleString()}<span class="split">${Math.round(c.ad[0]*100)}% → ${Math.round(c.ad[4]*100)}% of ${LOPS.toLocaleString()}</span></td><td>${kn(TCB*c.ad[4]*c.att/100)} a year<span class="split">${c.att}% of eligible bookings</span></td><td>${c.nw.toLocaleString()}</td><td>${m(f.p)}</td><td>${m(f.t)}</td><td class="tot">${m(f.p+f.t)}</td><td>${m(f.a)}</td><td>${m(f.p+f.t+f.a)}</td></tr>`;}).join('');
+  const R=fixed('real'); $('heroTot').textContent=m(R.p+R.t+R.a); $('heroVq').textContent=m(R.p+R.t); $('heroPlace').textContent=m(R.p); $('heroTc').textContent=m(R.t); $('heroAcq').textContent=m(R.a);
+  $('tcFh2').textContent='$'+TCM.toFixed(2);
+
+  document.querySelectorAll('[data-sc]').forEach(b=>b.addEventListener('click',()=>{const c=SC[b.dataset.sc];st={sc:b.dataset.sc,adopt:Math.round(c.ad[4]*100),att:c.att,nw:c.nw};render();}));
+  for(const id of ['adopt','att','nw']) $(id).addEventListener('input',e=>{st[id]=+e.target.value;render();});
+  render();
+
+  const views={overview:[$('heroBody'),$('viewOverview'),$('foot')],walkthrough:[$('viewWalk')]};
+  function route(){
+    const walk=location.hash==='#walkthrough';
+    views.overview.forEach(el=>el.hidden=walk); views.walkthrough.forEach(el=>el.hidden=!walk);
+    document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',(a.dataset.tab==='walkthrough')===walk?'page':'false'));
+    if(walk){const f=$('wtFrame'); if(!f.getAttribute('src')) f.setAttribute('src','mockup.html'); window.scrollTo(0,0);}
+  }
+  addEventListener('hashchange',route); route();
+}
+</script>
+</body>
+</html>
+
+</body></html>
